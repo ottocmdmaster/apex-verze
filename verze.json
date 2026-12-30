@@ -1,6 +1,15 @@
 {
  "verze": [
   {
+   "verze": "2.6",
+   "datum": "30. 12. 2026",
+   "novinky": [
+    "busTopSet: po otevření trasy zkontroluje, jestli u stažených přestupů neplatí nový jízdní řád, a u tlačítka Přestupy ukáže ⚠",
+    "Přestupy stažené starší verzí je potřeba jednou stáhnout znovu, pak se hlídají samy",
+    "Nový panel: zvoneček „na znamení“ u konečné je černý"
+   ]
+  },
+  {
    "verze": "2.5",
    "datum": "30. 12. 2026",
    "novinky": [
