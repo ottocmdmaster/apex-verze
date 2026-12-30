@@ -1,6 +1,15 @@
 {
  "verze": [
   {
+   "verze": "2.4",
+   "datum": "30. 12. 2026",
+   "novinky": [
+    "Nový panel: dlouhý název zastávky s ikonami se zmenší, aby se vešel (dřív se ikony metra a vlaku uřízly)",
+    "Nový panel: na přestupní obrazovce je metro vždy nahoře a postupně se vystřídají všechny linky a směry",
+    "Linky, které v zastávce končí, se jako přestup neukazují"
+   ]
+  },
+  {
    "verze": "2.3",
    "datum": "30. 12. 2026",
    "novinky": [
