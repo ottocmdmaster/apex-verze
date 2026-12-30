@@ -1,6 +1,15 @@
 {
  "verze": [
   {
+   "verze": "2.3",
+   "datum": "30. 12. 2026",
+   "novinky": [
+    "Nový panel: přestupní obrazovka ukazuje, co z příští zastávky jede dál a za kolik minut",
+    "busTopSet: tlačítko Přestupy stáhne odjezdy všech linek z jízdních řádů DPP",
+    "busTopSet: vlastní přestupy se dají napsat u každé zastávky tlačítkem ⇄"
+   ]
+  },
+  {
    "verze": "2.2",
    "datum": "30. 12. 2026",
    "novinky": [
