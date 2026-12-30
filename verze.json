@@ -1,6 +1,14 @@
 {
  "verze": [
   {
+   "verze": "2.7",
+   "datum": "30. 12. 2026",
+   "novinky": [
+    "Nový panel na Macu a Linuxu: klávesa V otevře vnější panely vozu jako LED tabule – předek, bok a záď, přepínají se šipkami",
+    "Konečná se hlásí nahrávkami „Konečná zastávka.“ a „Prosíme vystupte.“, i u dřív uložených tras"
+   ]
+  },
+  {
    "verze": "2.6",
    "datum": "30. 12. 2026",
    "novinky": [
