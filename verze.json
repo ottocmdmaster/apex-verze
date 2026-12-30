@@ -1,6 +1,13 @@
 {
  "verze": [
   {
+   "verze": "2.8",
+   "datum": "30. 12. 2026",
+   "novinky": [
+    "Vnější panely: po příjezdu na konečnou se místo cíle ukáže „Nenastupujte“"
+   ]
+  },
+  {
    "verze": "2.7",
    "datum": "30. 12. 2026",
    "novinky": [
