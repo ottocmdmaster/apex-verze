@@ -1,6 +1,13 @@
 {
  "verze": [
   {
+   "verze": "2.5",
+   "datum": "30. 12. 2026",
+   "novinky": [
+    "Nový panel: na přestupní obrazovce je každá linka a směr jen jednou, s nejbližším odjezdem"
+   ]
+  },
+  {
    "verze": "2.4",
    "datum": "30. 12. 2026",
    "novinky": [
