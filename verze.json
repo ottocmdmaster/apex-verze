@@ -1,1 +1,20 @@
-{"verze": []}
+{
+ "verze": [
+  {
+   "verze": "2.1",
+   "datum": "30. 12. 2026",
+   "novinky": [
+    "Appky samy poznají, že vyšla nová verze, a ukážou, co je v ní nového",
+    "Linka se může na trase přečíslovat (10/9) a trasa může mít víc konečných",
+    "Změna linky se načte i z jízdního řádu",
+    "Hlášení „tato tramvaj pokračuje dále jako linka číslo…“",
+    "busTopSet: tlačítko ▶ přehraje hlášení zastávky",
+    "busTopSet: trasa se dá poslat do mobilu přes QR kód",
+    "busTopSet: přestupy na metro a vlak se nastaví samy podle jízdního řádu",
+    "busTopSet: Vložit linku najde i linky X",
+    "Nový panel umí barevná schémata",
+    "Opraveno: zastávky Zoo Praha a KD Mlejn z jízdního řádu dostanou svoje hlášení"
+   ]
+  }
+ ]
+}
