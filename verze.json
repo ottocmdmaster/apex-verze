@@ -1,6 +1,18 @@
 {
  "verze": [
   {
+   "verze": "2.2",
+   "datum": "30. 12. 2026",
+   "novinky": [
+    "busTopSet: linky 17 a 22 se z jízdního řádu načtou celé a s hlášením",
+    "busTopSet: z řádků „příj.“ a „odj.“ už nevznikají zastávky navíc (hlavně noční linky)",
+    "busTopSet: víc zastávek z jízdního řádu najde svoje hlášení (Waltrovka, Kapitána Stránského, Nemocnice Bulovka, obchodní centra…)",
+    "Nová zastávka Planetárium Praha i s hlášením",
+    "Opraveny názvy zastávek Miškovice, Píškova, Královice a U Lomů",
+    "Opraveno: Písková má svoje hlášení, dřív se hrála Píškova"
+   ]
+  },
+  {
    "verze": "2.1",
    "datum": "30. 12. 2026",
    "novinky": [
