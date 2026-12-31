@@ -1,6 +1,14 @@
 {
  "verze": [
   {
+   "verze": "2.14",
+   "datum": "31. 12. 2026",
+   "novinky": [
+    "busTopSet: Vložit linku i Importovat JŘ po výběru směru nabídnou i opačný směr jako cestu zpět",
+    "busTopSet: přestupy se stahují i pro cestu zpět a hlídá se u nich, jestli neplatí nový jízdní řád"
+   ]
+  },
+  {
    "verze": "2.13",
    "datum": "31. 12. 2026",
    "novinky": [
