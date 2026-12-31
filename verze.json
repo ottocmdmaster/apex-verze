@@ -1,6 +1,14 @@
 {
  "verze": [
   {
+   "verze": "2.15",
+   "datum": "31. 12. 2026",
+   "novinky": [
+    "busTopSet: když má linka jen krátkodobý jízdní řád (třeba na Silvestra), Přestupy to napíšou, místo aby hlásily chybu",
+    "busTopSet: až u takové linky začne platit další jízdní řád, ukáže se ⚠, že jde přestupy stáhnout znovu"
+   ]
+  },
+  {
    "verze": "2.14",
    "datum": "31. 12. 2026",
    "novinky": [
