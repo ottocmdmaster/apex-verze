@@ -1,6 +1,13 @@
 {
  "verze": [
   {
+   "verze": "2.16",
+   "datum": "31. 12. 2026",
+   "novinky": [
+    "busTopSet: v okně Cesta zpět jde tlačítkem Z jízdního řádu stáhnout skutečný opačný směr i k hotové trase, umí to i přečíslované linky (10/9)"
+   ]
+  },
+  {
    "verze": "2.15",
    "datum": "31. 12. 2026",
    "novinky": [
