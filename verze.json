@@ -1,6 +1,15 @@
 {
  "verze": [
   {
+   "verze": "2.13",
+   "datum": "31. 12. 2026",
+   "novinky": [
+    "Jízda tam a zpět: na konečné panel dalším stiskem P obrátí směr a jede zpátky, pak zase tam",
+    "busTopSet: tlačítkem Cesta zpět se vybere, jestli se jede po stejných zastávkách obráceně, nebo podle jiné uložené trasy",
+    "busTopSet: poslední změny trasy jdou vrátit tlačítkem Vrátit nebo Cmd+Z (na Linuxu Ctrl+Z)"
+   ]
+  },
+  {
    "verze": "2.12",
    "datum": "31. 12. 2026",
    "novinky": [
