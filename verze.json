@@ -1,6 +1,13 @@
 {
  "verze": [
   {
+   "verze": "2.17",
+   "datum": "31. 12. 2026",
+   "novinky": [
+    "busTopSet: po stažení cesty zpět z jízdního řádu se rovnou nabídne i stažení přestupů pro oba směry"
+   ]
+  },
+  {
    "verze": "2.16",
    "datum": "31. 12. 2026",
    "novinky": [
