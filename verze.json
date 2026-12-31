@@ -1,6 +1,22 @@
 {
  "verze": [
   {
+   "verze": "2.11",
+   "datum": "30. 12. 2026",
+   "novinky": [
+    "Vnější panely: klávesa N ukáže místo linky nápis Manipulační jízda, Zvláštní jízda nebo Zkušební jízda, dalším stiskem se vrátí linka",
+    "Ovládání nového panelu: P = odhlásit zastávku a jet dál, V = vnější panely, H = ruční hlášení, S = úprava trasy, F = celá obrazovka, Cmd+R (na Linuxu Ctrl+R) = jízda od začátku",
+    "Ovládání okna vnějších panelů: šipky nebo 1, 2, 3 = předek, bok, záď, N = nápis, P = odhlásit zastávku, F = celá obrazovka"
+   ]
+  },
+  {
+   "verze": "2.10",
+   "datum": "30. 12. 2026",
+   "novinky": [
+    "Vnější panely: pod „Nenastupujte“ je menším písmem i anglicky „Please do not board“"
+   ]
+  },
+  {
    "verze": "2.9",
    "datum": "30. 12. 2026",
    "novinky": [
