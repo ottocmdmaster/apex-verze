@@ -1,6 +1,13 @@
 {
  "verze": [
   {
+   "verze": "2.12",
+   "datum": "31. 12. 2026",
+   "novinky": [
+    "busTopSet: tlačítkem H u zastávky jde vybrat hlášení, které v ní panel zahraje sám, po příjezdu nebo po odjezdu (třeba „Využívejte prosím k nástupu a výstupu všechny dveře“)"
+   ]
+  },
+  {
    "verze": "2.11",
    "datum": "30. 12. 2026",
    "novinky": [
